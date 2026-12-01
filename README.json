@@ -106,7 +106,7 @@
             "id": 175039309,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-10-19T10:47:48Z",
+            "last_commit": "2026-12-01T06:59:27Z",
             "open_issues": 39,
             "owner": "siriwatknp",
             "repo": "mui-treasury",
@@ -576,11 +576,11 @@
             "id": 23083156,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T12:19:56Z",
-            "open_issues": 1514,
+            "last_commit": "2026-12-01T04:21:13Z",
+            "open_issues": 1506,
             "owner": "mui",
             "repo": "material-ui",
-            "stars": 99424,
+            "stars": 99431,
             "topics": [
               "design-system",
               "material-design",
@@ -607,7 +607,7 @@
             "open_issues": 19,
             "owner": "async-labs",
             "repo": "saas",
-            "stars": 4536,
+            "stars": 4534,
             "topics": [
               "aws-s3",
               "aws-ses",
@@ -745,7 +745,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:12:31.331Z",
+    "last_updated": "2026-12-01T07:47:38.715Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Material-UI resources and related projects. The main idea is that everyone can contribute here, so we can have a central repository of informations about Material-UI that we keep up-to-date ",
